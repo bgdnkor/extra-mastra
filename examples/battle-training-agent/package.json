@@ -1,0 +1,24 @@
+{
+  "name": "examples-battle-training-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mastra tactical arena analyst agent connected to the battle.training Season 3 Streamable HTTP MCP server",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "live-mcp": "tsx src/index.ts --live-mcp",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^1.3.0",
+    "@mastra/core": "latest",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
